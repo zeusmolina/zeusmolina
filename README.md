@@ -5,10 +5,9 @@
 
 ## 👨‍💻 Sobre
 
-Desenvolvedor full stack com experiência na construção de aplicações web completas, desde a interface do usuário até a lógica de back-end e banco de dados.  
-Foco em código organizado, soluções escaláveis e segurança, sempre priorizando a experiência do usuário e a manutenibilidade do projeto.
+Desenvolvedor full stack com atuação no desenvolvimento de aplicações web completas, integrando front-end, back-end e banco de dados. Experiência na criação de sistemas em PHP com MySQL, interfaces responsivas com JavaScript, jQuery e Bootstrap, além da implementação de integrações via APIs REST.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=zeusmolina&layout=compact&langs_count=6&theme=dark&hide_border=true)
+Foco em código organizado, segurança da aplicação, regras de negócio bem definidas e soluções escaláveis, sempre priorizando desempenho, manutenibilidade e experiência do usuário.
 
 ## 🛠️ Tecnologias & Ferramentas
 
